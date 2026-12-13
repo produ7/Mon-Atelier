@@ -2006,13 +2006,13 @@ render();
 
 /* 👇👇 COLLE ICI LA CONFIG FIREBASE (voir les explications) 👇👇 */
 var FIREBASE_CONFIG = {
-  apiKey: "AIza…",
+  apiKey: "AIzaSyAcSIX1jQ2aqrPGf8h64Z0nu87QS9kEbg0",
   authDomain: "mon-atelier-kathy.firebaseapp.com",
   projectId: "mon-atelier-kathy",
   storageBucket: "mon-atelier-kathy.firebasestorage.app",
   messagingSenderId: "459407169323",
-  appId: "1:459407169323:web:…",
-  measurementId: "G-…"
+  appId: "1:459407169323:web:7154b013332ec8d855d76e",
+  measurementId: "G-3F47KNNVRF"
 };
 /* exemple :
 var FIREBASE_CONFIG = {
