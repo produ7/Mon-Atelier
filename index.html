@@ -1,0 +1,36 @@
+<meta charset="utf-8">
+<div class="app">
+  <aside class="sidebar">
+    <div class="logo">🧶 <span>Mon Atelier</span></div>
+    <nav id="nav"></nav>
+  </aside>
+
+  <main class="main">
+    <header class="topbar">
+      <button class="burger" data-action="menu" aria-label="Menu">☰</button>
+      <input type="search" id="rechercheGlobale" placeholder="🔍 Est-ce que j'ai déjà… ? (laine bleue, aquarelle, washi…)">
+    </header>
+    <section id="page"></section>
+  </main>
+</div>
+
+<div class="modal-fond" id="modal">
+  <div class="modal">
+    <div class="modal-tete">
+      <h2 id="modalTitre"></h2>
+      <button type="button" class="btn-icone" data-action="fermer-modal">✕</button>
+    </div>
+    <form id="modalForm">
+      <div id="modalCorps"></div>
+      <div class="modal-pied">
+        <button type="button" class="btn" data-action="fermer-modal">Annuler</button>
+        <button type="submit" class="btn btn-principal">Enregistrer</button>
+      </div>
+    </form>
+  </div>
+</div>
+
+<div id="toast" class="toast"></div>
+
+<link rel="stylesheet" href="style.css">
+<script src="script.js" charset="utf-8"></script>
